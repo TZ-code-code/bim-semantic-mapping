@@ -1,0 +1,21 @@
+Category,Subcategory,Family,Example_Types
+Wall,Basic Wall,Basic Wall,Chase - GWB & Metal Stud; Core - Concrete 10; Exterior - Rainscreen variants; Interior Partition types
+Wall,Curtain Wall,Curtain Wall,Block 37/39/41/43 Storefront; Glazing Wall - Stair; Solar Panels
+Wall,Parapet/Other,Parapet Cap Bandstand,Parapet Cap Bandstand
+Door,Curtain Wall Door,Door-Curtain-Wall-Double-Storefront,Door-Curtain-Wall-Double-Storefront
+Door,Curtain Wall Door,Door-Curtain-Wall-Single-Storefront,Door-Curtain-Wall-Single-Storefront
+Door,Revolving/Metal Door,Door-Exterior-Revolving-Full Glass-Metal,78x108
+Door,Opening,Door-Opening,32x84; 60x84
+Door,Overhead/Rolling Door,Door-Overhead-Rolling,Access Door
+Door,Double Flush,Door-Passage-Double-Flush,72x84
+Door,Single Flush,Door-Passage-Single-Flush,26x84; 36x84; 36x96; 42x96 (Exterior)
+Door,Single Flush Double Acting,Door-Passage-Single-Flush-Dbl_Acting,36x96
+Door,Single Full Lite,Door-Passage-Single-Full_Lite,36x96 Storefront
+Door,Single Two Lite,Door-Passage-Single-Two_Lite,34x84 (90 MIN); 36x84 (90 MIN); 36x89 (90 MIN)
+Window,Opening Cut,Schematic Opening Cut,Schematic Opening Cut
+Window,Double Hung,Window-Double-Hung,50x98; 74x98
+Window,Double Hung,Window-Double-Hung-Double,74x98
+Window,Fixed,Window-Fixed,39x76 (Solar Wall); 50x80
+Window,Fixed,Window-Fixed-Transom,50x80
+Window,Louvers,Window-Louvers,22x24
+Window,Sliding Double,Window-Sliding-Double,50x60

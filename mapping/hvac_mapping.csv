@@ -1,0 +1,7 @@
+Category,Subcategory,Family,Example_Types
+Mechanical Equipment,Heat Recovery Unit,HeatRecoveryUnit,Heat Recovery Unit (HRU)
+Duct,Rectangular Duct,Rectangular Duct,Rectangular Elbow - Mitered; Rectangular Tee
+Duct,Round Duct,Round Duct,Round Elbow - Mitered; Round Tee
+Flex Duct,Flex Duct,Flex Duct - Round,Flex Duct - Round
+Air Terminal,Supply Diffuser,Supply Diffuser,Supply Diffuser
+Air Terminal,Return Air Grille,Return Air Grille,Return Air Grille

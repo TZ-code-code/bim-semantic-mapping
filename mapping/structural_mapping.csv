@@ -1,0 +1,17 @@
+Category,Subcategory,Family,Example_Types
+Structural Column,Concrete Column,Concrete-Rectangular-Column,CC24x24
+Structural Column,Steel Column,W Shapes-Column,W10x49; W14x109; W18x119; W8x31
+Structural Column,Steel Column,HSS-Hollow Structural Section-Column,HSS6x6x5/8
+Structural Column,Reference Column,SC_Reference Column,SC_Reference Column
+Structural Beam/Framing,Concrete Beam,Concrete-Rectangular Beam,CB18x24; CB24x51; CB24x24; CB24x30; CB24x39
+Structural Beam/Framing,Steel Beam,W Shapes,W12x26; W14x30; W16x26; W18x55; W18x86; W30x235; W36x232; W8x10
+Structural Beam/Framing,Bar Joist,K-Series Bar Joist-Angle Web,16K2; 16K6; 20K6
+Structural Beam/Framing,Bar Joist,LH-Series Bar Joist,18LH04
+Structural Beam/Framing,Steel Angle/Channel,SF_Steel L Angle,_Size
+Structural Beam/Framing,Steel Angle/Channel,C Shapes,C8x11.5
+Structural Floor/Slab,Concrete Slab,Floor,1 1/2 Metal Roof Deck NO Concrete; Concrete 10; Concrete 12; Concrete 6; NW Concrete on Metal Deck
+Structural Foundation,Foundation Slab,Foundation Slab,FNDN-36
+Structural Foundation,Wall Foundation,Wall Foundation,Bearing Footing - 36x18
+Structural Foundation,Pile Cap,SFD_Pile_Cap_Rectangle,36x36x24 Pile_24; 36x36x24 Pile_30
+Structural Foundation,Round Foundation,SFD_Round,24x24x20; 24x24x25; 30x30x25
+Structural Wall,Concrete Wall,Basic Wall,Concrete 10; Concrete 12; Concrete 18; Concrete 24
